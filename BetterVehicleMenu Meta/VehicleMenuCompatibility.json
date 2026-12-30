@@ -1,6 +1,23 @@
 {
   "schemaVersion": 1,
   "compatibility": {
+    "0.7.15": {
+      "buyMode": "PNNNEBJOMIB",
+      "header": "MMGDJLBJHEE",
+      "selectBaseByIndex": "NPJEGEMFFLI",
+      "selectBase": "PPNHBCHOEHI",
+      "policeTab": "COEIIMFHEAK",
+      "swatTab": "BNPLMMPPAIM",
+      "fireTab": "GMDNMGBNBIK",
+      "rescueTab": "CFJAEKBHJBI",
+      "departmentDispatcher": "HFFFDLIKAEL",
+      "buyTab": "OEFJICBMIMG",
+      "vehicleScrollView": "ADJBOFKOOKO",
+      "vehicleElementData": "IIPLKEPIGMH",
+      "baseManager": "HKBMONBGPHJ",
+      "baseList": "KHLFNIEJNPK",
+      "baseListGetter": "get_KHLFNIEJNPK"
+    },
     "0.7.13": {
       "buyMode": "PNNNEBJOMIB",
       "header": "MMGDJLBJHEE",
